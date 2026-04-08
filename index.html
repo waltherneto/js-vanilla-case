@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Lead JS Vanilla Case</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #111;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .actions {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    a.button {
+      display: inline-block;
+      text-decoration: none;
+      background: #111;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+
+    a.button.secondary {
+      background: #e5e7eb;
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Tech Lead HTML/JavaScript Vanilla Case</h1>
+    <p>
+      Case comparativo de BEFORE vs AFTER em JavaScript Vanilla, simulando um painel
+      operacional com foco em performance, DOM, concorrência, resiliência e observabilidade.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>BEFORE</h2>
+        <p>
+          Versão legado com re-render completo, polling concorrente, flood de chamadas,
+          ausência de debounce e maior risco de degradação operacional.
+        </p>
+        <div class="actions">
+          <a class="button" href="./before/index.html">Abrir BEFORE</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>AFTER</h2>
+        <p>
+          Versão refatorada com renderização incremental, event delegation, retry com
+          backoff, controle de concorrência e métricas operacionais.
+        </p>
+        <div class="actions">
+          <a class="button" href="./after/index.html">Abrir AFTER</a>
+          <a class="button secondary" href="./README.md">Ver README</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

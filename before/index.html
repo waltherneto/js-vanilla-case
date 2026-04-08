@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Before - Painel Operacional</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Before - Painel Operacional de Pedidos</h1>
+
+    <div class="toolbar">
+      <input id="search" type="text" placeholder="Buscar por cliente..." />
+      <select id="statusFilter">
+        <option value="all">Todos</option>
+        <option value="pending">Pendente</option>
+        <option value="processing">Processando</option>
+        <option value="completed">Concluído</option>
+        <option value="canceled">Cancelado</option>
+      </select>
+      <button id="refreshBtn">Atualizar</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="list" id="orderList"></div>
+
+    <div class="logs" id="logs"></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "tech-lead-js-vanilla-case",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Case before vs after em JavaScript Vanilla para entrevista de Tech Lead",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "benchmark:note": "echo \"Abra after/index.html e execute window.__CASE_BENCHMARK__.runAfterSnapshot() no console\""
+  }
+}
